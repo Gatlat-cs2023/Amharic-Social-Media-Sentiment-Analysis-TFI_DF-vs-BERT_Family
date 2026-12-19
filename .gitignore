@@ -1,0 +1,30 @@
+# Comment data and anything derived from it NEVER goes in git
+data/*
+!data/.gitkeep
+*.csv
+!config/*.csv
+*.jsonl
+*.parquet
+*.xlsx
+*.xls
+
+# Secrets
+.env
+*.key
+secrets*
+service-account*.json
+
+# Models / checkpoints
+checkpoints/
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store
