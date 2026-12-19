@@ -1,0 +1,21 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+
+# Transformers (AfroXLMR fine-tuning)
+torch
+transformers>=4.40
+datasets
+accelerate
+sentencepiece
+protobuf
+
+# Data collection (YouTube Data API v3)
+google-api-python-client
+
+# Demo and tests
+gradio
+pytest
