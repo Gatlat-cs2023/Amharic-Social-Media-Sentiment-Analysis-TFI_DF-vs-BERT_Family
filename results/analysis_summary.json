@@ -1,0 +1,352 @@
+{
+ "bootstrap": [
+  {
+   "comparison": "AfroXLMR - TF-IDF, E2",
+   "diff": 0.047,
+   "ci_lo": 0.026,
+   "ci_hi": 0.068,
+   "p": 0.0004,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR - TF-IDF, E3",
+   "diff": 0.054,
+   "ci_lo": 0.017,
+   "ci_hi": 0.093,
+   "p": 0.0024,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR - TF-IDF, E4",
+   "diff": 0.05,
+   "ci_lo": 0.026,
+   "ci_hi": 0.074,
+   "p": 0.0,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR - TF-IDF, E3TOPIC",
+   "diff": 0.05,
+   "ci_lo": 0.018,
+   "ci_hi": 0.082,
+   "p": 0.0048,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR: E3 - E2 (in-domain data vs zero-shot)",
+   "diff": 0.121,
+   "ci_lo": 0.09,
+   "ci_hi": 0.152,
+   "p": 0.0,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR: E4 - E2",
+   "diff": 0.078,
+   "ci_lo": 0.056,
+   "ci_hi": 0.101,
+   "p": 0.0,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR: E3 - E4 (does adding AfriSenti help?)",
+   "diff": 0.042,
+   "ci_lo": 0.012,
+   "ci_hi": 0.073,
+   "p": 0.0048,
+   "clear": true
+  },
+  {
+   "comparison": "AfroXLMR: E3 video-grouped - topic-grouped (topic leakage)",
+   "diff": 0.013,
+   "ci_lo": -0.008,
+   "ci_hi": 0.033,
+   "p": 0.198,
+   "clear": false
+  },
+  {
+   "comparison": "TF-IDF: E3 - E2 (in-domain data vs zero-shot)",
+   "diff": 0.113,
+   "ci_lo": 0.079,
+   "ci_hi": 0.146,
+   "p": 0.0,
+   "clear": true
+  },
+  {
+   "comparison": "TF-IDF: E4 - E2",
+   "diff": 0.075,
+   "ci_lo": 0.045,
+   "ci_hi": 0.105,
+   "p": 0.0,
+   "clear": true
+  },
+  {
+   "comparison": "TF-IDF: E3 - E4 (does adding AfriSenti help?)",
+   "diff": 0.038,
+   "ci_lo": 0.005,
+   "ci_hi": 0.067,
+   "p": 0.0248,
+   "clear": true
+  },
+  {
+   "comparison": "TF-IDF: E3 video-grouped - topic-grouped (topic leakage)",
+   "diff": 0.009,
+   "ci_lo": -0.011,
+   "ci_hi": 0.027,
+   "p": 0.3604,
+   "clear": false
+  },
+  {
+   "comparison": "TF-IDF: E4 video-grouped - topic-grouped",
+   "diff": -0.0,
+   "ci_lo": -0.017,
+   "ci_hi": 0.017,
+   "p": 0.9564,
+   "clear": false
+  },
+  {
+   "comparison": "TF-IDF: E3 - E4, topic-grouped",
+   "diff": 0.029,
+   "ci_lo": -0.006,
+   "ci_hi": 0.061,
+   "p": 0.1128,
+   "clear": false
+  }
+ ],
+ "calibration": [
+  {
+   "system": "tfidf_e2",
+   "ECE": 0.041,
+   "ECE_after_TS": 0.037,
+   "NLL": 0.969,
+   "NLL_after_TS": 0.969,
+   "mean_conf": 0.511,
+   "accuracy": 0.522,
+   "T_all": 0.9
+  },
+  {
+   "system": "afro_e2",
+   "ECE": 0.211,
+   "ECE_after_TS": 0.077,
+   "NLL": 1.125,
+   "NLL_after_TS": 0.917,
+   "mean_conf": 0.78,
+   "accuracy": 0.57,
+   "T_all": 2.41
+  },
+  {
+   "system": "tfidf_e3",
+   "ECE": 0.128,
+   "ECE_after_TS": 0.016,
+   "NLL": 0.848,
+   "NLL_after_TS": 0.787,
+   "mean_conf": 0.512,
+   "accuracy": 0.64,
+   "T_all": 0.48
+  },
+  {
+   "system": "afro_e3",
+   "ECE": 0.187,
+   "ECE_after_TS": 0.056,
+   "NLL": 0.935,
+   "NLL_after_TS": 0.73,
+   "mean_conf": 0.888,
+   "accuracy": 0.701,
+   "T_all": 2.1
+  },
+  {
+   "system": "tfidf_e4",
+   "ECE": 0.075,
+   "ECE_after_TS": 0.027,
+   "NLL": 0.816,
+   "NLL_after_TS": 0.788,
+   "mean_conf": 0.557,
+   "accuracy": 0.632,
+   "T_all": 0.63
+  },
+  {
+   "system": "afro_e4",
+   "ECE": 0.104,
+   "ECE_after_TS": 0.037,
+   "NLL": 0.816,
+   "NLL_after_TS": 0.76,
+   "mean_conf": 0.776,
+   "accuracy": 0.673,
+   "T_all": 1.58
+  }
+ ],
+ "subgroups": {
+  "script": [
+   {
+    "group": "ethiopic",
+    "n": 1110,
+    "neg/neu/pos": "340/268/502",
+    "flag": "",
+    "tfidf_e2": 0.558,
+    "afro_e2": 0.601,
+    "tfidf_e3": 0.635,
+    "afro_e3": 0.7
+   },
+   {
+    "group": "latin",
+    "n": 296,
+    "neg/neu/pos": "57/103/136",
+    "flag": "",
+    "tfidf_e2": 0.204,
+    "afro_e2": 0.325,
+    "tfidf_e3": 0.526,
+    "afro_e3": 0.583
+   },
+   {
+    "group": "mixed",
+    "n": 158,
+    "neg/neu/pos": "37/32/89",
+    "flag": "",
+    "tfidf_e2": 0.408,
+    "afro_e2": 0.554,
+    "tfidf_e3": 0.603,
+    "afro_e3": 0.668
+   }
+  ],
+  "topic": [
+   {
+    "group": "Business_Shopping",
+    "n": 233,
+    "neg/neu/pos": "88/100/45",
+    "flag": "",
+    "tfidf_e2": 0.439,
+    "afro_e2": 0.53,
+    "tfidf_e3": 0.615,
+    "afro_e3": 0.642
+   },
+   {
+    "group": "Crime_Justice",
+    "n": 206,
+    "neg/neu/pos": "31/47/128",
+    "flag": "",
+    "tfidf_e2": 0.497,
+    "afro_e2": 0.535,
+    "tfidf_e3": 0.644,
+    "afro_e3": 0.603
+   },
+   {
+    "group": "Entertainment_Podcast",
+    "n": 140,
+    "neg/neu/pos": "36/13/91",
+    "flag": "",
+    "tfidf_e2": 0.457,
+    "afro_e2": 0.523,
+    "tfidf_e3": 0.504,
+    "afro_e3": 0.655
+   },
+   {
+    "group": "Ethnic_Regional_Social",
+    "n": 225,
+    "neg/neu/pos": "66/51/108",
+    "flag": "",
+    "tfidf_e2": 0.477,
+    "afro_e2": 0.513,
+    "tfidf_e3": 0.544,
+    "afro_e3": 0.657
+   },
+   {
+    "group": "Politics_Government",
+    "n": 180,
+    "neg/neu/pos": "106/26/48",
+    "flag": "",
+    "tfidf_e2": 0.526,
+    "afro_e2": 0.537,
+    "tfidf_e3": 0.533,
+    "afro_e3": 0.612
+   },
+   {
+    "group": "Sports_Education",
+    "n": 150,
+    "neg/neu/pos": "26/46/78",
+    "flag": "",
+    "tfidf_e2": 0.514,
+    "afro_e2": 0.524,
+    "tfidf_e3": 0.687,
+    "afro_e3": 0.701
+   },
+   {
+    "group": "Technology",
+    "n": 244,
+    "neg/neu/pos": "50/86/108",
+    "flag": "",
+    "tfidf_e2": 0.531,
+    "afro_e2": 0.539,
+    "tfidf_e3": 0.613,
+    "afro_e3": 0.66
+   },
+   {
+    "group": "Travel_Culture",
+    "n": 186,
+    "neg/neu/pos": "31/34/121",
+    "flag": "",
+    "tfidf_e2": 0.496,
+    "afro_e2": 0.553,
+    "tfidf_e3": 0.55,
+    "afro_e3": 0.727
+   }
+  ],
+  "sensitivity": [
+   {
+    "group": "normal",
+    "n": 1159,
+    "neg/neu/pos": "262/326/571",
+    "flag": "",
+    "tfidf_e2": 0.503,
+    "afro_e2": 0.555,
+    "tfidf_e3": 0.639,
+    "afro_e3": 0.682
+   },
+   {
+    "group": "sensitive",
+    "n": 405,
+    "neg/neu/pos": "172/77/156",
+    "flag": "",
+    "tfidf_e2": 0.509,
+    "afro_e2": 0.533,
+    "tfidf_e3": 0.551,
+    "afro_e3": 0.646
+   }
+  ],
+  "toxic": [
+   {
+    "group": "not toxic",
+    "n": 1485,
+    "neg/neu/pos": "355/403/727",
+    "flag": "",
+    "tfidf_e2": 0.503,
+    "afro_e2": 0.545,
+    "tfidf_e3": 0.617,
+    "afro_e3": 0.671
+   },
+   {
+    "group": "toxic",
+    "n": 79,
+    "neg/neu/pos": "79/0/0",
+    "flag": "*",
+    "tfidf_e2": 0.224,
+    "afro_e2": 0.258,
+    "tfidf_e3": 0.274,
+    "afro_e3": 0.282
+   }
+  ]
+ },
+ "macro_f1": {
+  "tfidf_e2": 0.511,
+  "afro_e2": 0.5576,
+  "tfidf_e3": 0.6241,
+  "afro_e3": 0.6782,
+  "tfidf_e4": 0.5862,
+  "afro_e4": 0.636,
+  "tfidf_e3topic": 0.6151,
+  "afro_e3topic": 0.6654,
+  "tfidf_e4topic": 0.5863
+ },
+ "n_comments": 1564,
+ "n_videos": 32,
+ "bootstrap_resamples": 5000
+}
