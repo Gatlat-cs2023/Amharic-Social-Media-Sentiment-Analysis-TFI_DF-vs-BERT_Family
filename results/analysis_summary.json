@@ -348,5 +348,27 @@
  },
  "n_comments": 1564,
  "n_videos": 32,
- "bootstrap_resamples": 5000
+ "bootstrap_resamples": 5000,
+ "toxic_negative_recall": {
+  "tfidf_e2": {
+   "toxic": 0.506,
+   "other_negatives": 0.38
+  },
+  "afro_e2": {
+   "toxic": 0.633,
+   "other_negatives": 0.431
+  },
+  "tfidf_e3": {
+   "toxic": 0.696,
+   "other_negatives": 0.648
+  },
+  "afro_e3": {
+   "toxic": 0.734,
+   "other_negatives": 0.639
+  }
+ },
+ "toxic_negative_recall_n": {
+  "toxic": 79,
+  "other_negatives": 355
+ }
 }
