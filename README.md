@@ -17,7 +17,7 @@ Assignment 2 capstone (Project 6), Dept. of Artificial Intelligence and Robotics
 - In-domain labels help: E3 is about 0.11–0.12 above E2.
 - Latin-script comments are the hardest for both models.
 
-E2–E4 are scored on 1,564 labeled comments. Confidence intervals, calibration and subgroup results are in `results/` and the report.
+E2–E4 are scored on 1,564 labeled comments. Paired differences, calibration, subgroup results and toxic-comment recall are in `results/`; per-model confidence intervals are in the report.
 
 ## Data
 
