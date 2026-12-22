@@ -31,10 +31,11 @@ E2–E4 are scored on 1,564 labeled comments. Confidence intervals, calibration 
 | Path | Contents |
 |---|---|
 | `notebooks/` | 01 collection, 02 baselines (E1/E2), 03 E3/E4, 04 analysis, 05 quality checks, 06 demo |
+| `src/amhsent/` | helper code, including text scrubbing |
 | `config/` | video list and fold assignments |
+| `docs/` | labeling guide |
 | `results/` | aggregate JSON results |
-| `figures/` | figures |
-| `report/` | project report |
+| `figures/` | learning curve and reliability plots |
 | `scripts/` | secret scan |
 
 ## How to run
