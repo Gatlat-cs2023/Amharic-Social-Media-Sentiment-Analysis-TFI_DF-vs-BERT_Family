@@ -37,6 +37,7 @@ E2–E4 are scored on 1,564 labeled comments. Paired differences, calibration, s
 | `results/` | aggregate JSON results |
 | `figures/` | learning curve and reliability plots |
 | `scripts/` | secret scan |
+| `report/` | project report |
 
 ## How to run
 
