@@ -19,6 +19,16 @@ Assignment 2 capstone (Project 6), Dept. of Artificial Intelligence and Robotics
 
 E2–E4 are scored on 1,564 labeled comments. Paired differences, calibration, subgroup results and toxic-comment recall are in `results/`; per-model confidence intervals are in the report.
 
+## Figures
+
+![TF-IDF learning curve](figures/learning_curve_tfidf.png)
+
+*Learning curve for the TF-IDF model.*
+
+![Reliability diagram for E3](figures/reliability_e3.png)
+
+*Reliability diagram for E3 (YouTube only): predicted confidence compared with observed accuracy.*
+
 ## Data
 
 - **AfriSenti (Amharic):** 5,984 train, 1,497 dev, 1,999 test tweets, from the [shared-task repository](https://github.com/afrisenti-semeval/afrisent-semeval-2023).
@@ -57,6 +67,9 @@ The labeled YouTube comments are not released, so E2–E4 cannot be reproduced e
 
 Course research only. Not for content moderation or profiling people.
 
-## Data licence
+## License
 
-AfriSenti's licence statements differ (CC BY 4.0 in the repository README, CC BY-NC-SA 4.0 on Hugging Face). It is used here for non-commercial coursework.
+Code is released under the MIT License (see `LICENSE`). This does not cover third-party data or models:
+- AfriSenti dataset (Muhammad et al., 2023): CC BY 4.0
+- AfroXLMR-base (Davlan/afro-xlmr-base): MIT
+- YouTube comments are not included in this repository.

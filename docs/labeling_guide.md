@@ -48,6 +48,5 @@ Illustrative examples (replace with your own pilot examples as the rules settle)
 6. **Limitation to state:** one annotator labeled all data.
 
 ## Rule change log
-| Date | Rule | Change | Items rechecked |
-|---|---|---|---|
-| | | | |
+
+No rules were changed during labeling.
